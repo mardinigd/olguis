@@ -1,0 +1,18 @@
+OLGUIS · TIENDA EN HTML, CSS Y JAVASCRIPT
+
+Para verla, descomprime el ZIP y abre index.html en tu navegador.
+Para alojarla, sube index.html, styles.css, app.js y la carpeta assets juntos.
+El sitio no requiere instalación ni dependencias externas.
+
+El carrito guarda las cantidades en el navegador. Genera un mensaje que
+puedes copiar y enviar a @olguis_bocados, el perfil indicado en el rebranding.
+El precio, la disponibilidad y la entrega se confirman por mensaje.
+
+Para habilitar pedidos por WhatsApp, abre app.js y escribe el número comercial
+confirmado en whatsappNumber, con el código de país y solo dígitos (57 para Colombia).
+Verifica el perfil comercial de Instagram, las presentaciones y los diseños de empaque
+con Olguis antes de poner la página a disposición de sus clientes.
+
+El logotipo, el patrón, las imágenes de empaque y la imagen de la sección
+Nuestra historia proceden del rebranding suministrado. La portada contiene
+una ilustración original generada para esta web.

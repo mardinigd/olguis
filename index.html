@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conoce los Diabolines y Rosquitas artesanales de Olguis, elaborados por mujeres en Cartagena de Indias.">
+  <meta name="theme-color" content="#15253e">
+  <title>Olguis | Sabor que transforma vidas</title>
+  <link rel="icon" href="assets/og.webp" type="image/webp">
+  <link rel="preload" as="image" href="assets/cartagena.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#productos">Saltar al catálogo</a>
+  <header class="header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#inicio" aria-label="Olguis, inicio"><img src="assets/logo.webp" alt="Olguis, sabor que transforma vidas" width="150" height="68"></a>
+      <nav aria-label="Principal">
+        <a href="#productos">Productos</a>
+        <a href="#historia">Nuestra historia</a>
+      </nav>
+      <button class="bag" type="button" data-open-cart>
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1.1 13H3.9L5 8Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
+        <span>Mi pedido</span><span class="bag-count" id="bag-count">0</span>
+      </button>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-content wrap">
+        <p class="eyebrow"><span class="mark" aria-hidden="true">✦</span> Hecho en Cartagena de Indias</p>
+        <h1 id="hero-title">Sabor que<br><em>transforma</em><br>vidas.</h1>
+        <p class="hero-copy">Diabolines y rosquitas de mantequilla, elaborados a mano por mujeres de Cartagena.</p>
+        <a class="button button-gold" href="#productos">Ver productos</a>
+      </div>
+    </section>
+    <div class="pattern" aria-hidden="true"></div>
+    <section class="catalog wrap" id="productos" aria-labelledby="catalog-title">
+      <div class="section-head">
+        <h2 id="catalog-title">Los bocados de Olguis</h2>
+        <p>Dos clásicos de mantequilla para compartir en la mesa o llevar de merienda.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product">
+          <div class="product-image gold"><img src="assets/diabolines.webp" alt="Diseño del empaque de Diabolines Olguis, con una mano junto a los bocados" width="650" height="929" loading="lazy"><span>500 g</span></div>
+          <div class="product-body">
+            <div><h3>Diabolines</h3><p>Bocados redonditos sabor mantequilla.</p></div>
+            <button class="button button-outline" type="button" data-add="diabolines" aria-label="Agregar Diabolines al pedido">Agregar <span aria-hidden="true">+</span></button>
+          </div>
+        </article>
+        <article class="product">
+          <div class="product-image sea"><img src="assets/rosquitas.webp" alt="Diseño del empaque de Rosquitas Olguis, con la ilustración de una mujer con canasta" width="650" height="931" loading="lazy"><span>500 g</span></div>
+          <div class="product-body">
+            <div><h3>Rosquitas</h3><p>Rosquitas artesanales sabor mantequilla.</p></div>
+            <button class="button button-outline" type="button" data-add="rosquitas" aria-label="Agregar Rosquitas al pedido">Agregar <span aria-hidden="true">+</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="catalog-note">Consulta el precio, la disponibilidad y la entrega al enviar tu pedido.</p>
+    </section>
+    <section class="story" id="historia" aria-labelledby="story-title">
+      <div class="story-grid wrap">
+        <img class="story-image" src="assets/historia.webp" alt="Imagen del rebranding de Olguis que celebra a las mujeres productoras" width="1300" height="725" loading="lazy">
+        <div class="story-copy">
+          <p class="eyebrow"><span class="mark" aria-hidden="true">✦</span> Nuestra historia</p>
+          <h2 id="story-title">Las manos detrás del sabor</h2>
+          <p>Olguis nació en Cartagena del trabajo de Forjando Sueños de Madres. Las mujeres que elaboran cada bocado mantienen viva la tradición artesanal y construyen una fuente de ingresos para sus hogares.</p>
+          <a class="button button-gold" href="#productos">Explorar el catálogo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#inicio" aria-label="Volver al inicio"><img src="assets/logo.webp" alt="Olguis" width="126" height="57" loading="lazy"></a>
+      <p>Cartagena de Indias, Colombia</p>
+      <a href="https://www.instagram.com/olguis_bocados/" target="_blank" rel="noopener noreferrer">Instagram de Olguis</a>
+    </div>
+  </footer>
+  <dialog class="cart" id="cart" aria-labelledby="cart-title">
+    <div class="cart-header">
+      <h2 id="cart-title">Mi pedido</h2>
+      <form method="dialog"><button class="icon-button" aria-label="Cerrar pedido">×</button></form>
+    </div>
+    <div class="cart-main">
+      <p id="empty-cart">Elige Diabolines o Rosquitas para armar tu pedido.</p>
+      <ul class="cart-items" id="cart-items"></ul>
+      <div class="order" id="order" hidden>
+        <p>Envía tu selección a Olguis para consultar precio, disponibilidad y entrega.</p>
+        <div id="whatsapp-order" hidden><a class="button button-gold" id="whatsapp-link" target="_blank" rel="noopener noreferrer">Abrir WhatsApp</a></div>
+        <div class="copy-order">
+          <label for="order-text">Mensaje del pedido</label>
+          <textarea id="order-text" rows="6" readonly></textarea>
+          <div class="order-actions">
+            <button class="button button-gold" id="copy-order" type="button">Copiar pedido</button>
+            <a class="button button-outline" href="https://www.instagram.com/olguis_bocados/" target="_blank" rel="noopener noreferrer">Abrir Instagram</a>
+          </div>
+        </div>
+        <p class="order-status" id="order-status" role="status"></p>
+      </div>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-atomic="true"></div>
+</body>
+</html>
